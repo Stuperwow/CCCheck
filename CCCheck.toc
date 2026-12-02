@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: CCCheck
+## Notes: Shows which crowd control works on an NPC - on its tooltip and by your target - and learns per-mob immunities. /cccheck
+## Author: Tim
+## Version: 1.0.0
+## SavedVariables: CCCheckDB
+## IconTexture: Interface\AddOns\CCCheck\CCCheck.tga
+
+CCCheck.lua
